@@ -314,7 +314,7 @@ const Skiper39 = () => {
       )}
 
       {/* "WHY ME?" Text with hover roll effect */}
-      <div className="absolute top-[25%] left-1/2 z-20 -translate-x-1/2 text-black cursor-pointer text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter uppercase">
+      <div className="absolute top-[25%] left-1/2 z-20 -translate-x-1/2 text-black cursor-pointer text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter uppercase whitespace-nowrap">
         <div className="group overflow-hidden h-[1.1em] leading-[1.1em]">
           <div className="transition-transform duration-[600ms] ease-[cubic-bezier(0.76,0,0.24,1)] group-hover:-translate-y-1/2">
             <div className="h-[1.1em] flex items-center justify-center">WHY ME?</div>

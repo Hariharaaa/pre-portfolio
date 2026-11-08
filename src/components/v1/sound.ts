@@ -37,6 +37,12 @@ if (typeof window !== "undefined") {
   events.forEach((e) => window.addEventListener(e, unlock));
 }
 
+// Call from a click handler (like the intro's Enter button) to switch audio on and confirm with a chime
+export function enableSound() {
+  const c = getCtx();
+  c?.resume().then(() => playDing()).catch(() => {});
+}
+
 function ready() {
   if (muted || !ctx || ctx.state !== "running") return null;
   return ctx;
