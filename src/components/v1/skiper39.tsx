@@ -277,7 +277,7 @@ const Skiper39 = () => {
     <div className="relative h-svh w-full overflow-hidden bg-white text-black">
       {/* Top Navigation */}
       <nav className="absolute top-0 left-0 w-full z-50 flex items-center justify-between px-5 md:px-16 py-6 border-b border-gray-200">
-        <div className="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tighter text-black">
+        <div className="text-xl sm:text-2xl md:text-3xl font-bold tracking-tighter text-black">
           HARIHARA SRINIVAS
         </div>
         <div className="hidden md:flex items-center gap-10 text-sm font-semibold tracking-wide text-gray-800">
@@ -292,7 +292,7 @@ const Skiper39 = () => {
           onClick={() => setMenuOpen((open) => !open)}
           aria-expanded={menuOpen}
           aria-controls="mobile-menu"
-          className="md:hidden border-[3px] border-black bg-white text-black text-[12px] font-black uppercase tracking-[0.15em] px-3 py-2 shadow-[3px_3px_0_#000] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-[translate,box-shadow]"
+          className="md:hidden border-[3px] border-black bg-white text-black text-[12px] font-bold uppercase tracking-[0.15em] px-3 py-2 shadow-[3px_3px_0_#000] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-[translate,box-shadow]"
         >
           {menuOpen ? "✕ Close" : "☰ Menu"}
         </button>
@@ -305,7 +305,7 @@ const Skiper39 = () => {
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className="px-5 py-4 text-[22px] font-black tracking-tighter border-b-2 border-black last:border-b-0 active:bg-black active:text-white"
+              className="px-5 py-4 text-[22px] font-bold tracking-tighter border-b-2 border-black last:border-b-0 active:bg-black active:text-white"
             >
               {link.label}
             </a>
@@ -314,12 +314,12 @@ const Skiper39 = () => {
       )}
 
       {/* "WHY ME?" Text with hover roll effect */}
-      <div className="absolute top-[25%] left-1/2 z-20 -translate-x-1/2 text-black cursor-pointer text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter uppercase whitespace-nowrap">
+      <div className="absolute top-[25%] left-1/2 z-20 -translate-x-1/2 text-black cursor-pointer text-6xl md:text-8xl lg:text-9xl font-bold tracking-tighter uppercase whitespace-nowrap">
         <div className="group overflow-hidden h-[1.1em] leading-[1.1em]">
           <div className="transition-transform duration-[600ms] ease-[cubic-bezier(0.76,0,0.24,1)] group-hover:-translate-y-1/2">
             <div className="h-[1.1em] flex items-center justify-center">WHY ME?</div>
             <div 
-              className="h-[1.1em] flex items-center justify-center text-black font-black" 
+              className="h-[1.1em] flex items-center justify-center text-black font-bold" 
               style={{ fontFamily: "var(--font-display), sans-serif" }}
             >
               TRY ME!
